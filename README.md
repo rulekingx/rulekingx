@@ -21,4 +21,4 @@ Pure static browser tools (no subscription upload, all generation runs locally):
 ## Validation & Engineering Principles
 
 - **Zero external dependencies**: All schema and syntax checks (`validate-config.mjs`, `check-rules.mjs`) run on stock Node.js 18+.
-- **Up-to-date core syntax**: Templates target current stable releases (`sing-box v1.14.10`, `FlClash v0.9.6`, `v2rayN v7.25.6`, `Bettbox v1.20.5`) without deprecated `geoip`/`geosite` or legacy `dns-out` fields.
+- **Up-to-date core syntax**: Templates target current stable releases (`sing-box v1.14.11`, `FlClash v0.9.7`, `v2rayN v7.25.6`, `Bettbox v1.20.6`, `Clash Mi v1.0.35`) without deprecated `geoip`/`geosite` or legacy `dns-out` fields.
